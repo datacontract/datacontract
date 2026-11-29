@@ -260,7 +260,7 @@
     </script>
 
     <!-- Analytics -->
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="26c007b9-fa80-405f-b30e-cc1c05b70051"></script>
+    <script>/* skip the 1280x1200 crawler (CN/SG, one page view, invented utm tags) */window.umamiConfig=Object.assign(window.umamiConfig||{},{beforeSend:function(t,p){return p&&p.screen==="1280x1200"?false:p}});</script><script defer src="https://cloud.umami.is/script.js" data-website-id="26c007b9-fa80-405f-b30e-cc1c05b70051"></script>
   </head>
   <body>
     <div id="root"></div>
